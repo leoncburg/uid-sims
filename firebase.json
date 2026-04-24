@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      { "source": "/controller", "destination": "/controller.html" },
+      { "source": "/display", "destination": "/display.html" }
+    ]
+  }
+}

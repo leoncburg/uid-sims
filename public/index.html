@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sims Party</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="index-page">
+  <div class="index-container">
+    <div class="plumbob" id="plumbob">◆</div>
+    <h1 class="game-title">THE SIMS</h1>
+    <p class="subtitle">Party Edition</p>
+    <p class="choose-label">Choose your role:</p>
+    <div class="role-buttons">
+      <a href="controller.html" class="role-btn player-btn">
+        <span class="role-icon">🎮</span>
+        <span class="role-name">THE PLAYER</span>
+        <span class="role-desc">Control the Sim from outside</span>
+      </a>
+      <a href="display.html" class="role-btn sim-btn">
+        <span class="role-icon">🏠</span>
+        <span class="role-name">THE SIM</span>
+        <span class="role-desc">Display for the room screen</span>
+      </a>
+    </div>
+  </div>
+  <script>
+    const plumbob = document.getElementById('plumbob');
+    const colors = ['#00c853', '#69f0ae', '#00e676', '#b9f6ca', '#76ff03'];
+    let ci = 0;
+    setInterval(() => {
+      ci = (ci + 1) % colors.length;
+      plumbob.style.color = colors[ci];
+      plumbob.style.textShadow = `0 0 20px ${colors[ci]}`;
+    }, 600);
+  </script>
+</body>
+</html>
